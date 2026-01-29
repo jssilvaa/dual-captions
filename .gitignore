@@ -1,1 +1,8 @@
 .env
+bin/ 
+lib/ 
+include/python*/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
